@@ -1,0 +1,21 @@
+{
+  "name": "tc-minecraft",
+  "version": "0.1.0",
+  "description": "Share an unmodified Minecraft Java Edition server through the MISTL TCP tunnel, without opening ports. Unofficial.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tc-minecraft": "bin/tc-minecraft.mjs"
+  },
+  "scripts": {
+    "init": "node bin/tc-minecraft.mjs init",
+    "check": "node bin/tc-minecraft.mjs check",
+    "host": "node bin/tc-minecraft.mjs host",
+    "join": "node bin/tc-minecraft.mjs join",
+    "ping": "node scripts/mc-ping.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}

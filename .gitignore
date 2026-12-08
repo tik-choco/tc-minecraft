@@ -1,0 +1,36 @@
+# Node
+node_modules/
+
+# Your Minecraft server folder (jar, world, logs, settings, player data)
+server/
+*.jar
+
+# The same files if you run a server somewhere else inside this folder
+world/
+world_nether/
+world_the_end/
+logs/
+crash-reports/
+libraries/
+versions/
+eula.txt
+server.properties
+!templates/server.properties
+whitelist.json
+ops.json
+banned-players.json
+banned-ips.json
+usercache.json
+usernamecache.json
+
+# Measurement results
+results/
+*.csv
+ping-*.json
+direct.json
+tunnel.json
+recover.json
+
+# Secrets and local settings
+.env
+.env.*
